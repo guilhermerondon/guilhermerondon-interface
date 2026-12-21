@@ -9,7 +9,7 @@ export class LanguageService {
   private translations = {
     pt: {
       hero_title: "Arquitetura de Software e Desenvolvimento Full Stack",
-      hero_subtitle: "Engenharia de Sistemas focada em backends de alta performance (Python, C#, Go) e interfaces modernas em Angular.",
+      hero_subtitle: "Engenharia de Sistemas focada em backends de alta performance (C# / .NET, Go, Python) e interfaces modernas em Angular.",
       btn_projects: "Explorar Projetos",
       btn_about: "Sobre Mim",
       terminal_command: "> guilhermerondon.getProfile()",
@@ -18,8 +18,8 @@ export class LanguageService {
       nav_about: "Sobre",
       hero_badge: "Sistemas Escaláveis & Alta Performance",
       about_title: "Sobre Mim",
-      about_desc1: "Desenvolvedor Backend & Cloud focado em arquiteturas escaláveis. Minha trajetória envolve o domínio de linguagens como Python, C# e Go, com forte ênfase em containerização (Docker, Kubernetes) e ambientes de nuvem (Azure).",
-      about_desc2: "Busco sempre aliar as melhores práticas de Engenharia de Software com interfaces que ofereçam uma excelente experiência ao usuário (UI/UX), entregando projetos Full Stack completos e performáticos.",
+      about_desc1: "Desenvolvedor Backend & Cloud especializado em C# / .NET e arquiteturas escaláveis. Minha experiência também inclui Go e Python, com forte ênfase em conteinerização (Docker, Kubernetes) e ambientes em nuvem (Azure).",
+      about_desc2: "Busco sempre combinar as melhores práticas de Engenharia de Software com interfaces que ofereçam uma excelente experiência de usuário (UI/UX), entregando projetos Full Stack completos e de alta performance.",
       tech_stack: "Tech Stack",
       projects_title: "Meus Projetos",
       projects_subtitle: "Conheça as soluções Full Stack que desenvolvi, com foco em arquitetura escalável e design moderno.",
@@ -61,7 +61,7 @@ export class LanguageService {
     },
     en: {
       hero_title: "Software Architecture & Full Stack Development",
-      hero_subtitle: "Systems Engineering focused on high-performance backends (Python, C#, Go) and modern interfaces in Angular.",
+      hero_subtitle: "Systems Engineering focused on high-performance backends (C# / .NET, Go, Python) and modern interfaces in Angular.",
       btn_projects: "Explore Projects",
       btn_about: "About Me",
       terminal_command: "> guilhermerondon.getProfile()",
@@ -70,7 +70,7 @@ export class LanguageService {
       nav_about: "About",
       hero_badge: "Scalable Systems & High Performance",
       about_title: "About Me",
-      about_desc1: "Backend & Cloud Developer focused on scalable architectures. My background includes mastering languages like Python, C#, and Go, with a strong emphasis on containerization (Docker, Kubernetes) and cloud environments (Azure).",
+      about_desc1: "Backend & Cloud Developer specializing in C# / .NET and scalable architectures. My background also includes Go and Python, with a strong emphasis on containerization (Docker, Kubernetes) and cloud environments (Azure).",
       about_desc2: "I always seek to combine the best Software Engineering practices with interfaces that offer an excellent user experience (UI/UX), delivering complete and high-performance Full Stack projects.",
       tech_stack: "Tech Stack",
       projects_title: "My Projects",
